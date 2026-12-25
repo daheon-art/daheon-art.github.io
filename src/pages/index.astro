@@ -23,7 +23,7 @@ const series = SERIES.filter((s) => !s.hideOnHome).map((s) => {
         <span class="nw">{ARTIST.ho}</span> <span class="nw">{ARTIST.ko}</span>
         <span class="hanja">{ARTIST.hoHanja} {ARTIST.hanja}</span>
       </h1>
-      <p class="en-name">{ARTIST.en}</p>
+      <p class="en-name" lang="en">{ARTIST.en}</p>
       <p class="lead">한국화</p>
       <p class="links">
         <a href="/works/">작품 {works.length}점 보기 →</a>
@@ -59,7 +59,7 @@ const series = SERIES.filter((s) => !s.hideOnHome).map((s) => {
                 <Image src={cover.data.image} alt="" widths={[320, 480, 640]} sizes="(max-width: 700px) 45vw, 220px" />
               </div>
               <p class="name">{s.ko}</p>
-              <p class="en">{s.en}</p>
+              <p class="en" lang="en">{s.en}</p>
               <p class="meta">
                 {yearRange(list)} · {list.length}점
               </p>

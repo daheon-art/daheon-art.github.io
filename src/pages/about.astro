@@ -17,7 +17,7 @@ const folded = bio.sections.filter((s) => 'collapsed' in s && s.collapsed);
   <div class="wrap about">
     <header class="page-head">
       <h1>{ARTIST.ko} <span class="hanja">{ARTIST.hanja}</span></h1>
-      <p class="en-name">{ARTIST.en}</p>
+      <p class="en-name" lang="en">{ARTIST.en}</p>
       <ul class="profile">
         {bio.profile.map((p) => <li><span>{p.label}</span>{p.text}</li>)}
       </ul>

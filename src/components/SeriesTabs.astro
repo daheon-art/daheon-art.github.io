@@ -8,7 +8,8 @@ interface Props {
 const { current } = Astro.props;
 ---
 
-<ul class="tabs" aria-label="연작">
+<nav class="tabs-nav" aria-label="연작">
+<ul class="tabs">
   <li><a href="/works/" aria-current={!current ? 'page' : undefined}>전체</a></li>
   {
     SERIES.map((s) => (
@@ -20,3 +21,4 @@ const { current } = Astro.props;
     ))
   }
 </ul>
+</nav>

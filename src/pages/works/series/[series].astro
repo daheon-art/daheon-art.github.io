@@ -39,7 +39,7 @@ for (const w of list) {
     <header class="page-head">
       <h1>{s.ko}</h1>
       <p>
-        <span class="en">{s.en}</span> · {untitled ? '' : `${yearRange(list)} · `}{list.length}점
+        <span class="en" lang="en">{s.en}</span> · {untitled ? '' : `${yearRange(list)} · `}{list.length}점
       </p>
       {untitled && <p>{UNTITLED_NOTE}</p>}
     </header>
