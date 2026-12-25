@@ -14,8 +14,8 @@
   "id": "F-20260928_시청 수상기념전",
   "date": "2026-09-28",
   "year": 2026,
-  "name": "시청 수상기념전",
-  "venue": "",
+  "name": "제68회 부산시 문화상 수상 기념전 「時空의 빛, 變奏」",
+  "venue": "부산시청 제3전시실",
   "note": "",
   "works": [
    "L-1903",
@@ -227,7 +227,7 @@
   "id": "S-s06",
   "date": "2024",
   "year": 2024,
-  "name": "제49회 형상전 국제교류전 (the 49th HYEONGSANGJEON GROUP EXHIBITION International Exchang Exhibition)",
+  "name": "제49회 형상전 국제교류전 (the 49th HYEONGSANGJEON GROUP EXHIBITION International Exchange Exhibition)",
   "venue": "윤 갤러리 (대전 중구 대종로 529번길 43 유진빌딩 1층) / 헤비츠 갤러리 (대전 유성구 갑동로 14)",
   "note": "2024.11.07-11.13 (윤 갤러리) / 2024.11.25-12.01 (헤비츠 갤러리)",
   "works": [
@@ -282,8 +282,8 @@
   "id": "F-2023_안상철미술관",
   "date": "2023",
   "year": 2023,
-  "name": "안상철미술관",
-  "venue": "",
+  "name": "안상철미술관 개인전",
+  "venue": "양주",
   "note": "",
   "works": [
    "L-1104",
@@ -375,23 +375,15 @@
   ]
  },
  {
-  "id": "F-20211101_아트스탁",
-  "date": "2021-11-01",
-  "year": 2021,
-  "name": "아트스탁",
+  "id": "S-s31",
+  "date": "2014",
+  "year": 2014,
+  "name": "부산의 발견 2014",
   "venue": "",
-  "note": "아트스탁은 온라인 판매 플랫폼 등록",
+  "note": "",
   "works": [
-   "L-0911",
-   "L-1104",
-   "L-1406",
-   "L-1408",
-   "L-1706",
-   "L-1708",
-   "L-1803",
-   "L-1902",
-   "L-2001",
-   "W-0532"
+   "L-1103",
+   "W-0037"
   ]
  },
  {
@@ -407,7 +399,7 @@
   "id": "S-s23",
   "date": "2013",
   "year": 2013,
-  "name": "제33회 부산미술제 (The 33th Busan Art Festival)",
+  "name": "제33회 부산미술제 (The 33rd Busan Art Festival)",
   "venue": "부산광역시청 3 전시실 (한국화 부문)",
   "note": "2013.11.18 - 11.23",
   "works": [
@@ -418,7 +410,7 @@
   "id": "S-s22",
   "date": "2012",
   "year": 2012,
-  "name": "제32회 부산미술제 (The 32th Busan Art Festival)",
+  "name": "제32회 부산미술제 (The 32nd Busan Art Festival)",
   "venue": "부산광역시청 1,2,3 전시실 (한국화 부문)",
   "note": "2012.12.3 - 12.8",
   "works": [
@@ -429,7 +421,7 @@
   "id": "S-s21",
   "date": "2011",
   "year": 2011,
-  "name": "제31회 부산미술제 (The 31th Busan Art Festival)",
+  "name": "제31회 부산미술제 (The 31st Busan Art Festival)",
   "venue": "부산문화회관 (한국화 부문)",
   "note": "2011.11.21 - 11.26",
   "works": [
@@ -475,8 +467,8 @@
   "id": "S-s35",
   "date": "2005",
   "year": 2005,
-  "name": "2ND GONJU INTERNATION ART FESTIVAL 2005 - The 1st GIAF Grand Prize Awarded Artist Exhibition KIM, SOO-GIL (제2회 공주국제미술제, 제1회 GIAF 대상 수상작가전)",
-  "venue": "Limlip Art Musseum (Special Exhibition Hall) (임립미술관 특별전시실, 791-1 Gisan-ri, Gyeryeong-myeon, Gongju-ci, Chugnam, Korea)",
+  "name": "2ND GONGJU INTERNATIONAL ART FESTIVAL 2005 - The 1st GIAF Grand Prize Awarded Artist Exhibition KIM, SOO-GIL (제2회 공주국제미술제, 제1회 GIAF 대상 수상작가전)",
+  "venue": "Limlip Art Museum (Special Exhibition Hall) (임립미술관 특별전시실, 791-1 Gisan-ri, Gyeryeong-myeon, Gongju-si, Chungnam, Korea)",
   "note": "2005.10.14(FRI) ~ 11.2(WED), Open 2005.10.14(FRI) PM 4:00",
   "works": [
    "W-0552",
@@ -659,17 +651,5 @@
   "venue": "시민회관전시장",
   "note": "1982.6.28 - 7.4",
   "works": []
- },
- {
-  "id": "S-s31",
-  "date": "",
-  "year": null,
-  "name": "부산의발견 2014",
-  "venue": "",
-  "note": "",
-  "works": [
-   "L-1103",
-   "W-0037"
-  ]
  }
 ]

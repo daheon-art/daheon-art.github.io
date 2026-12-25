@@ -11,7 +11,7 @@ width_cm: 134
 medium_ko: "지본채묵"
 medium_en: "Indian ink, color on paper"
 collection: ""
-exhibitions: ["F-20211101_아트스탁", "F-2023_안상철미술관"]
+exhibitions: ["F-2023_안상철미술관"]
 image: "./image.jpg"
 image_source: "filename_image"
 status: "draft"
