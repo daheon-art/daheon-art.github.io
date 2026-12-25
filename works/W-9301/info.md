@@ -14,5 +14,5 @@ collection: ""
 exhibitions: ["S-s01"]
 image: "./image.jpg"
 image_source: "catalog2008"
-status: "draft"
+status: "reviewed"
 ---

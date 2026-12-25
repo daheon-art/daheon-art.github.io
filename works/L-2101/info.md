@@ -14,5 +14,5 @@ collection: ""
 exhibitions: []
 image: "./image.jpg"
 image_source: "filename_image"
-status: "draft"
+status: "reviewed"
 ---

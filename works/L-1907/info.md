@@ -14,5 +14,5 @@ collection: ""
 exhibitions: ["F-2023_안상철미술관"]
 image: "./image.jpg"
 image_source: "filename_image"
-status: "draft"
+status: "reviewed"
 ---

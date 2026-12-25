@@ -14,5 +14,5 @@ collection: ""
 exhibitions: ["S-s04"]
 image: "./image.jpg"
 image_source: "raw_crop"
-status: "draft"
+status: "reviewed"
 ---
